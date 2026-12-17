@@ -1,7 +1,7 @@
 {
-  "name": "Passo Livre — Clube de Corrida",
-  "short_name": "Passo Livre",
-  "description": "Carteirinha digital de membro do Clube de Corrida Passo Livre.",
+  "name": "CIE — Carteira de Identificação Estudantil",
+  "short_name": "CIE",
+  "description": "Carteira de Identificação Estudantil",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
